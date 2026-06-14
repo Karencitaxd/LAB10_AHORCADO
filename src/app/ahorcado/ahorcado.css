@@ -1,0 +1,127 @@
+.contenedor {
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  color: #2c3e50;
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.categoria {
+  color: #7f8c8d;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.ahorcado-svg {
+  margin: 10px auto;
+}
+
+.palabra {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.letra {
+  font-size: 2rem;
+  font-weight: bold;
+  border-bottom: 3px solid #2c3e50;
+  min-width: 30px;
+  text-align: center;
+  color: #2c3e50;
+}
+
+.errores {
+  color: #e74c3c;
+  font-size: 1rem;
+}
+
+.letras-erradas {
+  color: #e74c3c;
+  font-size: 0.9rem;
+}
+
+.teclado {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin: 20px 0;
+}
+
+.teclado button {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #2c3e50;
+  background-color: white;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #2c3e50;
+}
+
+.teclado button:hover:not([disabled]) {
+  background-color: #2c3e50;
+  color: white;
+}
+
+.teclado button.correcta {
+  background-color: #27ae60;
+  color: white;
+  border-color: #27ae60;
+}
+
+.teclado button.incorrecta {
+  background-color: #e74c3c;
+  color: white;
+  border-color: #e74c3c;
+}
+
+.teclado button[disabled] {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.mensaje {
+  font-size: 1.3rem;
+  font-weight: bold;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.ganaste {
+  background-color: #d5f5e3;
+  color: #1e8449;
+}
+
+.perdiste {
+  background-color: #fadbd8;
+  color: #922b21;
+}
+
+.reiniciar {
+  margin-top: 15px;
+  padding: 12px 25px;
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.reiniciar:hover {
+  background-color: #1a252f;
+}
